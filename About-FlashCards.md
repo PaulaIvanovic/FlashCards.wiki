@@ -1,4 +1,6 @@
-# Welcome to the FlashCards wiki!
+<img src="https://cdn-icons-png.freepik.com/512/3829/3829780.png?ga=GA1.1.2131300252.1701939736&" height="200" width="200">
+
+# FlashCards - your new favorite way to learn
 ## About FlashCards
 FlashCards is a machine-learning based desktop application invented to help students keep their school materials well-organized and easily accessible for  learning and revising. Mimicking the real-world flash cards used for testing and improving memory through practiced information retrieval, FlashCards enables users to manually write cards or extract them from a _.pdf_ or _.ppt_ file, making the learning process even quicker and less painful.
 
