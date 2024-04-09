@@ -1,4 +1,4 @@
-<img src="https://cdn-icons-png.freepik.com/512/3829/3829780.png?ga=GA1.1.2131300252.1701939736&" height="200" width="200">
+<img src="https://cdn-icons-png.freepik.com/512/3829/3829780.png?ga=GA1.1.2131300252.1701939736&" height="100" width="100"></img> 
 
 
 ## About FlashCards
