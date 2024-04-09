@@ -1,2 +1,2 @@
-                                                               made by students at Riteh
+##### _FlashCards_ is made by students at Riteh
 
