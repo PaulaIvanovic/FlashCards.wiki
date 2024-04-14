@@ -3,9 +3,6 @@ To further simplify teamwork and keep track of everyone's involvement, every tea
 
 | Issue No | Issue Title          | Issue Assigned To |
 |----------|----------------------|-------------------|
-| #1       | GUI: Register Screen | Mia        |
-| #2       | GUI: Login Screen    | Mia        |
-| #3       | GUI: Home Screen     | Nika       |
-| #4       | Database: Prototype  | Mihael     |
-| #5       | Backend: Base Classes| Paula      |
-| #6       | GUI: Edit a group page| Hana|
+| #10      |  GUI: Register - window | Mia               |
+| #9       | GUI: Group of cards display - window    | Hana |
+| #7       | GUI: Login - window     | Mia|
